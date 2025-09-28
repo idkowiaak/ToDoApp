@@ -1,0 +1,372 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Montserrat", sans-serif;
+  background-color: #f0f4f8;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ========== HEADER & NAV ========== */
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  margin-top: 2vh;
+}
+
+nav {
+  width: 100%;
+}
+
+.nav-list {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  align-items: center;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #2c3e50;
+  text-transform: uppercase;
+  font-size: 26px;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #3498db;
+}
+
+.theme-toggle-btn {
+  background: transparent;
+  border: none;
+  font-size: 42px;
+  cursor: pointer;
+  color: #3498db;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 0;
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+.theme-toggle-btn:hover {
+  color: #2980b9;
+}
+
+/* ========== MAIN & BLOCK ========== */
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2vh;
+}
+
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.block {
+  width: 600px;
+  height: 600px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  color: #444;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.block-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.block-content h1 {
+  text-align: center;
+  font-weight: 700;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.underline {
+  width: 100%;
+  height: 2px;
+  background-color: #3498db;
+  margin-bottom: 20px;
+}
+
+/* ========== TASK LIST ========== */
+.todo-list {
+  flex: 1;
+  margin: 0 0 20px 0;
+  padding-left: 30px;
+  overflow-y: auto;
+  font-size: 24px;
+  font-weight: 500;
+  cursor: default;
+  color: #333;
+}
+
+.todo-item {
+  margin: 5px 0;
+  user-select: none;
+  color: #333;
+  margin-left: 4px;
+}
+
+.todo-item.completed {
+  text-decoration: line-through;
+  color: #999;
+}
+
+/* ========== INPUT & BUTTONS ========== */
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.todo-input {
+  flex: 1;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  background: #eaf2f8;
+  border: 2px solid #3498db;
+  color: #2c3e50;
+  transition: border-color 0.3s ease, background 0.3s ease, color 0.3s ease;
+}
+
+.todo-input::placeholder {
+  color: #95a5a6;
+}
+
+.todo-input:focus {
+  border-color: #2980b9;
+  outline: none;
+  background: #d6e6fb;
+}
+
+.add-btn,
+.remove-btn {
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: 15px;
+  border: none;
+  background-color: #3498db;
+  color: white;
+  padding: 18px 45px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.add-btn:hover,
+.remove-btn:hover {
+  background-color: #2980b9;
+  transform: translateY(-1px);
+}
+
+/* ========== FOOTER ========== */
+footer {
+  width: 100%;
+  color: #666;
+  padding: 20px 10px;
+  align-items: center;
+  margin-top: 2vh;
+}
+footer h3 {
+  font-size: 8px;
+  display: flex;
+  justify-content: center;
+}
+
+footer .social {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  justify-content: center;
+}
+footer .social i {
+  font-size: 32px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+  color: #3498db;
+}
+footer .social i:hover {
+  color: #2980b9;
+  transform: translateY(-2px);
+}
+
+/* ========== DARK THEME ========== */
+.dark-theme {
+  background-color: #1e1e1e;
+  color: #eee;
+}
+
+.dark-theme .block {
+  background-color: #333633;
+  color: #eee;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.05);
+}
+
+.dark-theme .nav-link,
+.dark-theme .theme-toggle-btn {
+  color: #eee;
+}
+
+.dark-theme .nav-link:hover,
+.dark-theme .theme-toggle-btn:hover {
+  color: #ccc;
+}
+
+.dark-theme .todo-input {
+  border-color: #ccc;
+  color: #eee;
+  background: #444;
+}
+
+.dark-theme .todo-input::placeholder {
+  color: #aaa;
+}
+
+.dark-theme .todo-input:focus {
+  background: #555;
+}
+
+.dark-theme .add-btn,
+.dark-theme .remove-btn {
+  background-color: #555;
+  color: #eee;
+}
+
+.dark-theme .add-btn:hover,
+.dark-theme .remove-btn:hover {
+  background-color: #777;
+}
+
+.dark-theme .todo-item {
+  color: #eee;
+}
+
+.dark-theme .todo-item.completed {
+  color: #888;
+}
+
+.dark-theme .underline {
+  background-color: #eee;
+}
+
+.dark-theme .social i {
+  color: #eee;
+}
+.dark-theme .social i:hover {
+  color: #777;
+}
+.dark-theme .aboutodo p {
+  color: #eee;
+}
+.dark-theme .contact-form p {
+  color: #eee;
+}
+.dark-theme span {
+  color: #fff;
+}
+
+/* ========== ABOUT ========== */
+
+span {
+  font-weight: bold;
+  color: #2980b9;
+  margin-right: 5px;
+}
+p {
+  font-size: 14px;
+  color: #000;
+}
+h2 {
+  font-size: 16px;
+}
+
+/* ========== CONTACT ========== */
+
+.contact-form p {
+  font-size: 14px;
+  color: #000;
+  margin-top: 30px;
+}
+
+/* ========== RESPONSIVE ========== */
+
+@media (max-width: 768px) {
+  .block {
+    width: 90%;
+    height: 100%;
+    padding: 20px;
+  }
+
+  .block-content h1 {
+    font-size: 28px;
+  }
+
+  .nav-list {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .theme-toggle-btn {
+    font-size: 32px;
+  }
+
+  .todo-list {
+    font-size: 20px;
+    padding-left: 20px;
+  }
+
+  .input-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .add-btn,
+  .remove-btn {
+    font-size: 14px;
+    padding: 12px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .block {
+    width: 90%;
+    height: 100%;
+    padding: 20px;
+  }
+  .add-btn,
+  .remove-btn {
+    width: 100%;
+  }
+
+  .todo-input {
+    width: 100%;
+  }
+}
