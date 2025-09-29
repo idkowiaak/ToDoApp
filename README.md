@@ -56,7 +56,7 @@ todo-app/
 1. Sklonuj repozytorium:
 
    ```bash
-   git clone https://github.com/idkowiaak/todo-app.git
+   git clone https://github.com/idkowiaak/ToDoApp.git
    ```
 
 2. Przejdź do folderu projektu:
