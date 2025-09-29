@@ -62,7 +62,7 @@ todo-app/
 2. Przejdź do folderu projektu:
 
    ```bash
-   cd todo-app
+   cd ToDoApp
    ```
 
 3. Otwórz `index.html` w przeglądarce:
